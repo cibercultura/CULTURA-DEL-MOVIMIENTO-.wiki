@@ -8,13 +8,13 @@ Descripción del taller
 
 2.	Ver link sobre cómo funciona el cuerpo humano:
 
-![Funcionamiento del cuerpo](https://www.youtube.com/watch?v=zabVr2bGrik)
+https://www.google.com.co/search?rlz=1C1CHBF_esCO796CO797&biw=1366&bih=637&tbm=isch&sa=1&ei=kngLW_3SE4LVzgLXgpzADg&q=como+funciona+el+cuerpo+humano&oq=como+funciona+el+cuerpo+humano&gs_l=img.3..0l5j0i30k1j0i24k1l4.56619.62787.0.63014.34.21.2.11.11.0.281.2244.4j9j3.16.0....0...1c.1.64.img..7.27.1779...35i39k1j0i67k1j0i10k1j0i10i67k1.0.4iXNIpMmZHA#imgrc=AMGiFh3HXlvgSM:
 
  https://www.youtube.com/watch?v=zabVr2bGrik
 
  
 
-3.	Ver el link sobre el movimiento articular y realizar los ejercicios del video. Eso te ayudará a disponer tu cuerpo para la actividad física. 
+3. Ver el link sobre el movimiento articular y realizar los ejercicios del video. Eso te ayudará a disponer tu cuerpo para la actividad física. 
 
 https://www.youtube.com/watch?v=WFnUCzmtMdg
 
